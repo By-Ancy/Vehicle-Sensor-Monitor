@@ -1,0 +1,6 @@
+File                | Responsibility
+main.py             | Runs the complete application
+sensor_reader.py    | Reads sensor data from CSV
+data_validator.py   | Checks whether readings are within limits
+sensor_data.csv     | Contains simulated vehicle sensor readings
+test_validator.py   | Tests the validation functionality
